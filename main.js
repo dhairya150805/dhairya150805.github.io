@@ -129,13 +129,60 @@ if(intro){
   reveal()
 }
 
-// Optional public URLs, in display order.
-const projectLinks = ['', '', '', '']
-document.querySelectorAll('article').forEach((entry,index)=>{
-  if(!projectLinks[index]) return
-  const a=document.createElement('a')
-  a.href=projectLinks[index]
-  a.textContent='View project ↗'
-  entry.append(a)
-})
+const filters=document.querySelector('.filters')
+if(filters){
+  const projects=[...document.querySelectorAll('#projects article')]
+  const buttons=[...filters.querySelectorAll('button')]
+  filters.hidden=false
+  buttons.forEach((button,i)=>{
+    const matches=project=>!i || project.classList.contains('featured')
+    button.textContent=(i?'Live demos':'All projects')+' ('+projects.filter(matches).length+')'
+    button.onclick=()=>{
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)))
+      projects.forEach(project=>project.hidden=!matches(project))
+    }
+  })
+}
+
+for(const gallery of document.querySelectorAll('.gallery')){
+  const track=gallery.querySelector('.slides')
+  const pager=gallery.querySelector('.pager')
+  const [prev,next]=pager.querySelectorAll('button')
+  const count=track.children.length
+  const label=pager.querySelector('output')
+  let current=0
+  pager.hidden=false
+  function update(index){
+    current=index
+    prev.disabled=index===0
+    next.disabled=index===count-1
+    label.value=(index+1)+' / '+count
+  }
+  function move(step){
+    update(Math.max(0,Math.min(count-1,current+step)))
+    track.scrollTo({left:current*track.clientWidth,behavior:motion.matches?'smooth':'instant'})
+  }
+  prev.onclick=()=>move(-1)
+  next.onclick=()=>move(1)
+  function syncSlide(){
+    if(!track.clientWidth) return
+    const index=Math.round(track.scrollLeft/track.clientWidth)
+    if(index!==current && index>=0 && index<count) update(index)
+  }
+  let settle
+  track.addEventListener('scroll',()=>{
+    clearTimeout(settle)
+    settle=setTimeout(syncSlide,120)
+  },{passive:true})
+  new ResizeObserver(()=>{
+    clearTimeout(settle)
+    if(track.clientWidth) track.scrollTo({left:current*track.clientWidth,behavior:'instant'})
+  }).observe(track)
+  gallery.addEventListener('keydown',event=>{
+    if(!['ArrowRight','ArrowLeft'].includes(event.key)) return
+    event.preventDefault()
+    move(event.key==='ArrowRight'?1:-1)
+    if(track.contains(event.target)) track.children[current].focus({preventScroll:true})
+  })
+}
 

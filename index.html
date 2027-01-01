@@ -29,10 +29,88 @@
 <span class="follow">Follow</span> <a href="https://github.com/dhairya150805">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/dhairya-isotiya-b0326a285/">LinkedIn</a></div>
 </section>
 <section id="projects"><h2>Projects</h2>
+<div class="project-tools">
+<p>Live demos run on Render’s free tier and may take a minute to start. Please use sample data.</p>
+<div class="filters" role="group" aria-label="Filter projects" hidden>
+<button aria-pressed="true">All projects (7)</button><button aria-pressed="false">Live demos (3)</button>
+</div></div>
 <div class="grid">
-<article><div class="entry"><h3>AI-Enabled Smart Bin</h3><span>Patent application published, SSIP funded</span></div><div class="art"><img width="1680" height="1000" src="cover1.png" alt="" loading="lazy" decoding="async"></div>
+<article><div class="entry"><h3>AI-Enabled Smart Bin</h3><span>Patent application published, SSIP funded</span></div><div class="gallery" role="group" aria-label="Smart Bin gallery">
+  <div class="slides">
+    <a href="projects/bin_cad_isometric.png" target="_blank" rel="noopener noreferrer" title="Open full-size image"><img loading="lazy" decoding="async" src="projects/bin_cad_isometric.png" alt="Smart Bin CAD drawing showing the gripper and separator drum"></a>
+    <a href="projects/mfe_1dcnn_arch.png" target="_blank" rel="noopener noreferrer" title="Open full-size image"><img loading="lazy" decoding="async" src="projects/mfe_1dcnn_arch.png" alt="Acoustic classification pipeline from microphone to material prediction"></a>
+    <a href="projects/dataset.png" target="_blank" rel="noopener noreferrer" title="Open full-size image"><img loading="lazy" decoding="async" src="projects/dataset.png" alt="Training and validation samples for bottles, cans and paper"></a>
+  </div>
+  <div class="pager" hidden>
+    <button type="button" aria-label="Previous picture" disabled>←</button>
+    <output aria-live="polite">1 / 3</output>
+    <button type="button" aria-label="Next picture">→</button>
+  </div>
+</div>
 <p>Can a bin tell what you threw away by listening? I led development of the classifier that identifies waste from the sound it makes on impact.</p>
-<small>Impact sound → Acoustic classifier → Waste category</small><a href="#research">Patent details ↘</a></article>
+<small>Impact sound → Acoustic classifier → Waste category</small><a href="#research">Patent details ↘</a> &nbsp; <a href="https://github.com/dhairya150805/AI-ENABLE-SMARTBIN" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<small class="credit">Figures © 2026 Deep Kakadiya, Gaurang Patel, Yug Thummar, Dhwani Navdia, Deep Mendha, Dhairya Isotiya and CHARUSAT. Reproduced with permission. <a href="projects/smartbin-license.txt">Rights notice</a></small>
+</article>
+<article id="convo" class="featured">
+<div class="entry"><h3>Convo AI</h3><span>Real-time AI call support</span></div>
+<div class="gallery" role="group" aria-label="Convo AI gallery">
+  <div class="slides">
+    <a href="projects/convo.jpg" target="_blank" rel="noopener noreferrer" title="Open full-size image"><img loading="lazy" decoding="async" src="projects/convo.jpg" alt="Convo AI live transcript, escalation risk and coaching suggestions"></a>
+    <a href="projects/coaching.jpg" target="_blank" rel="noopener noreferrer" title="Open full-size image"><img loading="lazy" decoding="async" src="projects/coaching.jpg" alt="Convo AI features for agents, supervisors and quality reviewers"></a>
+  </div>
+  <div class="pager" hidden>
+    <button type="button" aria-label="Previous picture" disabled>←</button>
+    <output aria-live="polite">1 / 2</output>
+    <button type="button" aria-label="Next picture">→</button>
+  </div>
+</div>
+<p>Support agents see a live transcript and suggested next steps during a call. Supervisors can spot conversations that may need intervention before the caller asks for help.</p>
+<ol class="flow" aria-label="Workflow"><li>Speech transcription</li><li>Intent and sentiment</li><li>Escalation risk</li><li>QA scorecard</li></ol>
+<ul class="features"><li>Updates coaching suggestions as each person speaks.</li><li>Links quality scores to the transcript lines that support them.</li></ul>
+<ul class="tech" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>React</li><li>TypeScript</li><li>Scikit-learn</li><li>WebSockets</li><li>SQLAlchemy</li><li>Docker</li></ul>
+<div class="project-actions"><a href="https://convo-ai-dhairya150805.onrender.com" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg>Live Demo</a><a href="https://github.com/dhairya150805/Convo-AI" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8 2 12l4 4M18 8l4 4-4 4M14 4l-4 16"/></svg>GitHub</a></div>
+<small class="credit">The self-service flow draws on <a href="https://github.com/dhairya150805/SuppotAI" target="_blank" rel="noopener noreferrer">SuppotAI</a>.</small>
+</article>
+<article id="documind" class="featured">
+<div class="entry"><h3>DocuMind AI</h3><span>Intelligent document processing</span></div>
+<div class="gallery" role="group" aria-label="DocuMind AI gallery">
+  <div class="slides">
+    <a href="projects/documind.jpg" target="_blank" rel="noopener noreferrer" title="Open full-size image"><img loading="lazy" decoding="async" src="projects/documind.jpg" alt="DocuMind dashboard with document types and compliance results"></a>
+    <a href="projects/ask.jpg" target="_blank" rel="noopener noreferrer" title="Open full-size image"><img loading="lazy" decoding="async" src="projects/ask.jpg" alt="Ask AI workspace for questions across case documents"></a>
+  </div>
+  <div class="pager" hidden>
+    <button type="button" aria-label="Previous picture" disabled>←</button>
+    <output aria-live="polite">1 / 2</output>
+    <button type="button" aria-label="Next picture">→</button>
+  </div>
+</div>
+<p>Reviewers can turn scanned records into searchable case files, check sensitive fields and trace answers back to the original documents.</p>
+<ol class="flow" aria-label="Workflow"><li>Multilingual OCR</li><li>Document classification</li><li>Compliance checks</li><li>Review and redaction</li></ol>
+<ul class="features"><li>Flags personal information and compliance risks for review before export.</li><li>Uses retrieval-augmented generation to answer questions with source citations.</li></ul>
+<ul class="tech" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>React</li><li>TypeScript</li><li>Scikit-learn</li><li>OpenCV</li><li>Tesseract OCR</li><li>Whisper</li><li>RAG</li><li>Docker</li></ul>
+<div class="project-actions"><a href="https://documind-ai-dhairya150805.onrender.com" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg>Live Demo</a><a href="https://github.com/dhairya150805/DocuMind-AI" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8 2 12l4 4M18 8l4 4-4 4M14 4l-4 16"/></svg>GitHub</a></div>
+<small class="credit">Based on <a href="https://github.com/dhairya150805/Automates_documentation_and_data_extraction_from_unstructured_documents." target="_blank" rel="noopener noreferrer">Dhairya Isotiya’s document extraction project</a>. <a href="projects/documind-license.txt" target="_blank" rel="noopener noreferrer">MIT license © 2026 Deep Kakadiya</a>.</small>
+</article>
+<article id="dinely" class="featured">
+<div class="entry"><h3>Dinely</h3><span>AI-powered restaurant management</span></div>
+<div class="gallery" role="group" aria-label="Dinely gallery">
+  <div class="slides">
+    <a href="projects/dinely.jpg" target="_blank" rel="noopener noreferrer" title="Open full-size image"><img loading="lazy" decoding="async" src="projects/dinely.jpg" alt="Dinely multilingual ordering assistant and example order"></a>
+    <a href="projects/menu.jpg" target="_blank" rel="noopener noreferrer" title="Open full-size image"><img loading="lazy" decoding="async" src="projects/menu.jpg" alt="Spice Garden demo restaurant with menu items and AI ordering"></a>
+  </div>
+  <div class="pager" hidden>
+    <button type="button" aria-label="Previous picture" disabled>←</button>
+    <output aria-live="polite">1 / 2</output>
+    <button type="button" aria-label="Next picture">→</button>
+  </div>
+</div>
+<p>Guests can place orders by voice or chat in Gujarati, Hindi or English. Restaurant teams can track incoming orders and review sales from the same platform.</p>
+<ol class="flow" aria-label="Workflow"><li>Voice or chat</li><li>Combo suggestions</li><li>Order confirmation</li><li>Kitchen queue</li></ol>
+<ul class="features"><li>Recommends drinks and sides that complement the selected dishes.</li><li>Gives restaurant owners sales analytics and lets administrators manage multiple restaurants.</li></ul>
+<ul class="tech" aria-label="Technologies"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>PostgreSQL support</li><li>Docker</li></ul>
+<div class="project-actions"><a href="https://dinely-dhairya150805.onrender.com" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg>Live Demo</a><a href="https://github.com/dhairya150805/dinely" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8 2 12l4 4M18 8l4 4-4 4M14 4l-4 16"/></svg>GitHub</a></div>
+<small class="credit">The demo uses SQLite and simulated payments. PostgreSQL is supported for deployment.</small>
+</article>
 <article><div class="entry"><h3>Medical Chatbot</h3><span>Medical document search</span></div><div class="art"><img width="1680" height="1000" src="cover2.png" alt="" loading="lazy" decoding="async"></div>
 <p>This chatbot searches medical documents for passages relevant to a question and uses them to generate an answer. I deployed the Flask app on AWS with Docker and GitHub Actions.</p>
 <small>Python · LangChain · Pinecone · Flask · AWS · Docker</small></article>
@@ -54,11 +132,11 @@
 <dl><dt>Coursework</dt><dd>Machine Learning, Deep Learning, NLP, Computer Vision, Data Structures and Algorithms, DBMS, Operating Systems</dd>
 <dt>Certifications</dt><dd>NPTEL Data Structures and Algorithms (Elite), NPTEL DBMS (Elite), Coursera Machine Learning with Python, HackerRank Java Basics</dd></dl></div>
 <div class="row"><h3>Skills</h3><dl>
-<dt>Machine learning and data</dt><dd>Scikit-learn, pandas, NumPy, seaborn, Matplotlib</dd>
-<dt>Languages and fundamentals</dt><dd>C++, Python, JavaScript, Data Structures and Algorithms</dd>
-<dt>Web development</dt><dd>Flask, React.js, Node.js</dd>
-<dt>Databases and storage</dt><dd>PostgreSQL, MongoDB, Pinecone</dd>
-<dt>Tools and technologies</dt><dd>GitHub, AWS, Power BI, n8n, LangChain</dd>
+<dt>Machine learning and data</dt><dd>Scikit-learn, pandas, NumPy, seaborn, Matplotlib, OpenCV, Tesseract OCR, Whisper, RAG</dd>
+<dt>Languages and fundamentals</dt><dd>C++, Python, JavaScript, TypeScript, Data Structures and Algorithms</dd>
+<dt>Web development</dt><dd>FastAPI, Flask, React.js, Next.js, Node.js, Tailwind CSS, WebSockets</dd>
+<dt>Databases and storage</dt><dd>PostgreSQL, MongoDB, Pinecone, SQLAlchemy</dd>
+<dt>Tools and technologies</dt><dd>Docker, GitHub, AWS, Power BI, n8n, LangChain</dd>
 </dl></div></section>
 <section id="achievements"><h2>Achievements</h2>
 <div class="row"><div class="entry"><h3>Government-funded invention</h3><span>2026</span></div><div>The Government of Gujarat funded the AI Smart Bin through SSIP. The Indian Patent Office published the patent application in July 2026.</div></div></section>

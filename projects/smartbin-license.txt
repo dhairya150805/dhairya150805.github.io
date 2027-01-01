@@ -1,0 +1,19 @@
+Copyright (c) 2026 Deep Kakadiya, Gaurang Patel, Yug Thummar, Dhwani Navdia,
+Deep Mendha, Dhairya Isotiya, and Charotar University of Science and
+Technology (CHARUSAT).
+
+All rights reserved.
+
+This repository contains academic research artifacts and a patent
+specification associated with Indian Patent Application No. 202621051127
+("AI Enabled Smart Bin", CHARUSAT). It is published for academic reference,
+evaluation, and demonstration of the authors' work.
+
+Permission is granted to view and cite these materials with proper
+attribution. The underlying invention is protected by a filed patent
+application; all patent rights are reserved. No license to the patented
+invention is granted by this repository. Reproduction, redistribution,
+or commercial use of the paper, figures, or patent specification requires
+the prior written permission of the authors and CHARUSAT.
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
