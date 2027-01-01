@@ -146,6 +146,7 @@ article p{font-size:20px;max-width:750px;line-height:1.5}
 .row .score{font-size:13px;color:#65666b;margin:17px 0 21px}
 .score strong{display:block;font-weight:400;font-size:34px;line-height:1.2;color:#1c1d20}
 dl{display:grid;grid-template-columns:150px 1fr;gap:8px 22px;margin-top:18px}
+#skills dl{grid-template-columns:215px 1fr}
 dd{margin:0}
 @media(max-width:1080px){.actions{flex-direction:column;align-items:flex-start}}
 @media(max-width:740px){
